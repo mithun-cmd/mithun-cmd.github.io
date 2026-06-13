@@ -1,4 +1,4 @@
-# 🛡️ Mithun Selva | Cybersecurity Portfolio
+# 🛡️ Mithun Selva M S | Cybersecurity Portfolio
 
 > Personal cybersecurity portfolio showcasing projects, lab reports, skills, and hands-on experience in Web Application Security, Penetration Testing, and Threat Detection.
 
