@@ -94,3 +94,35 @@ window.addEventListener("resize",()=>{
     canvas.height = window.innerHeight;
 
 });
+
+// Scroll Animation
+
+const observer = new IntersectionObserver(
+
+(entries)=>{
+
+entries.forEach((entry)=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add("show");
+
+}else{
+
+entry.target.classList.remove("show");
+
+}
+
+});
+
+},
+
+{
+threshold:0.15
+}
+
+);
+
+document
+.querySelectorAll(".hidden")
+.forEach((el)=>observer.observe(el));
